@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batman Boks Kulübü | Gücünü Keşfet</title>
+    <style>
+        /* Genel Tasarım */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #000;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 3px solid #ffcc00;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #ffcc00;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Hero Bölümü */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            color: #ffcc00;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        /* Bölümler */
+        .container {
+            padding: 50px 10% ;
+            text-align: center;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #262626;
+            padding: 20px;
+            border-radius: 8px;
+            border-bottom: 4px solid #ffcc00;
+        }
+
+        .btn {
+            background-color: #ffcc00;
+            color: #000;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+
+        /* Esentech Alt Bilgi Stili */
+        .esentech-footer {
+            font-size: 13px;
+            color: #555;
+            margin-top: 20px;
+            border-top: 1px solid #222;
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#egitimler">Eğitimler</a>
+        <a href="#iletisim">İletişim</a>
+    </nav>
+</header>
+
+<section class="hero" id="anasayfa">
+    <h1>BATMAN BOKS KULÜBÜ</h1>
+    <p>Ringin Hakimi Sen Ol!</p>
+    <a href="https://wa.me/905061702766" class="btn">ŞİMDİ KAYDOL</a>
+</section>
+
+<div class="container" id="hakkimizda">
+    <h2>Neden Biz?</h2>
+    <p>Batman'ın en disiplinli ve profesyonel boks salonunda, her seviyeye uygun antrenman programlarıyla formda kalın ve savunma sanatını öğrenin.</p>
+    
+    <div class="card-grid">
+        <div class="card">
+            <h3>Profesyonel Koçlar</h3>
+            <p>Lisanslı ve tecrübeli eğitmen kadrosu.</p>
+        </div>
+        <div class="card">
+            <h3>Modern Ekipman</h3>
+            <p>En kaliteli kum torbaları ve ring imkanı.</p>
+        </div>
+        <div class="card">
+            <h3>Grup & Özel Ders</h3>
+            <p>Size en uygun saatlerde çalışma fırsatı.</p>
+        </div>
+    </div>
+</div>
+
+<footer id="iletisim">
+    <h2>İletişim</h2>
+    <p>📍 Batman Merkez, Türkiye</p>
+    <p>📞 Telefon: 0506 170 2766</p>
+    <p>© 2026 Batman Boks Kulübü. Tüm Hakları Saklıdır.</p>
+    
+    <div class="esentech-footer">
+        Esentech tarafından oluşturuldu
+    </div>
+</footer>
+
+</body>
+</html>
